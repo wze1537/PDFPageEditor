@@ -6,8 +6,6 @@
 **中文** | [English](#english)
 
 一个可携带的 Windows PDF 拆分与合并工具。无需安装 Python、PDF 软件或任何运行库，打包为单个 exe，复制即用。
-![中文界面](screenshots/light-选中页面.png)
-![深色模式](screenshots/dark-选中页面.png)
 
 ## 功能
 
@@ -73,9 +71,6 @@ Linux/macOS 亦可运行（深色标题栏仅限 Windows 生效）。
 **[中文](#中文)** | English
 
 A portable Windows tool for splitting and merging PDF files. No Python, PDF reader, or runtime libraries required — ships as a single executable.
-
-![English UI](screenshots/en-light-selected.png)
-![Dark mode](screenshots/en-dark-selected.png)
 
 ## Features
 
