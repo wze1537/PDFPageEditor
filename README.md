@@ -60,7 +60,7 @@ Linux/macOS 亦可运行（深色标题栏仅限 Windows 生效）。
 
 ## 许可证
 
-本项目以 **AGPL-3.0** 开源（因渲染引擎 PyMuPDF 采用 AGPL 双授权，本项目随之采用同一许可证）。任何人可自由使用、修改、再分发，但再分发（含修改版 exe）必须同样以 AGPL 开源。第三方组件见 [THIRD_PARTY.md](THIRD_PARTY.md)。闭源商用需另购 [PyMuPDF 商业授权](https://pymupdf.io/licensing/)。
+本项目由 AI（glm-5.3）辅助完成开发，以 **AGPL-3.0** 开源（因渲染引擎 PyMuPDF 采用 AGPL 双授权，本项目随之采用同一许可证）。任何人可自由使用、修改、再分发，但再分发（含修改版 exe）必须同样以 AGPL 开源。第三方组件见 [THIRD_PARTY.md](THIRD_PARTY.md)。闭源商用需另购 [PyMuPDF 商业授权](https://pymupdf.io/licensing/)。
 
 ---
 
@@ -124,4 +124,4 @@ Linux/macOS also work (title-bar darkening is Windows-only).
 
 ## License
 
-This project is open-sourced under **AGPL-3.0** (the rendering engine PyMuPDF is dual-licensed under AGPL, so this project follows suit). You are free to use, modify, and redistribute — but redistributions (including modified exe) must also be AGPL open-source. Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md). Commercial closed-source use requires a [PyMuPDF commercial license](https://pymupdf.io/licensing/).
+This project was built with AI assistance by glm-5.3 and is open-sourced under **AGPL-3.0** (the rendering engine PyMuPDF is dual-licensed under AGPL, so this project follows suit). You are free to use, modify, and redistribute — but redistributions (including modified exe) must also be AGPL open-source. Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md). Commercial closed-source use requires a [PyMuPDF commercial license](https://pymupdf.io/licensing/).
