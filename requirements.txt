@@ -1,0 +1,4 @@
+pypdf==7.1.1
+PyMuPDF==2.2
+PySide6-Essentials==6.12.0
+pyinstaller==6.22.3
